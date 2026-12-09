@@ -120,7 +120,7 @@ EOT
         v.audio == null || (v.audio.audio_packing_mode == null || (contains(["SingleTrack", "OneChannelPerTrack", "OneChannelPerTrackWithMosTo8Tracks"], v.audio.audio_packing_mode)))
       )
     ])
-    error_message = "must be one of: SingleTrack, OneChannelPerTrack, OneChannelPerTrackWithMosTo8Tracks"
+    error_message = "must be one of: \"SingleTrack\", \"OneChannelPerTrack\", \"OneChannelPerTrackWithMosTo8Tracks\""
   }
   validation {
     condition = alltrue([
@@ -128,7 +128,7 @@ EOT
         v.audio == null || (v.audio.channels == null || (contains(["auto", "0", "1", "2"], v.audio.channels)))
       )
     ])
-    error_message = "must be one of: auto, 0, 1, 2"
+    error_message = "must be one of: \"auto\", \"0\", \"1\", \"2\""
   }
   validation {
     condition = alltrue([
@@ -136,7 +136,7 @@ EOT
         v.audio == null || (v.audio.codec == null || (contains(["AAC", "flac", "mp2", "mp3", "pcm", "vorbis"], v.audio.codec)))
       )
     ])
-    error_message = "must be one of: AAC, flac, mp2, mp3, pcm, vorbis"
+    error_message = "must be one of: \"AAC\", \"flac\", \"mp2\", \"mp3\", \"pcm\", \"vorbis\""
   }
   validation {
     condition = alltrue([
@@ -144,7 +144,7 @@ EOT
         v.audio == null || (v.audio.sample_rate == null || (contains(["auto", "22050", "32000", "44100", "48000", "96000"], v.audio.sample_rate)))
       )
     ])
-    error_message = "must be one of: auto, 22050, 32000, 44100, 48000, 96000"
+    error_message = "must be one of: \"auto\", \"22050\", \"32000\", \"44100\", \"48000\", \"96000\""
   }
   validation {
     condition = alltrue([
@@ -152,7 +152,7 @@ EOT
         v.audio_codec_options == null || (v.audio_codec_options.bit_depth == null || (contains(["8", "16", "24", "32"], v.audio_codec_options.bit_depth)))
       )
     ])
-    error_message = "must be one of: 8, 16, 24, 32"
+    error_message = "must be one of: \"8\", \"16\", \"24\", \"32\""
   }
   validation {
     condition = alltrue([
@@ -160,7 +160,7 @@ EOT
         v.audio_codec_options == null || (v.audio_codec_options.bit_order == null || (contains(["LittleEndian"], v.audio_codec_options.bit_order)))
       )
     ])
-    error_message = "must be one of: LittleEndian"
+    error_message = "must be one of: \"LittleEndian\""
   }
   validation {
     condition = alltrue([
@@ -168,7 +168,7 @@ EOT
         v.audio_codec_options == null || (v.audio_codec_options.signed == null || (contains(["Signed", "Unsigned"], v.audio_codec_options.signed)))
       )
     ])
-    error_message = "must be one of: Signed, Unsigned"
+    error_message = "must be one of: \"Signed\", \"Unsigned\""
   }
   validation {
     condition = alltrue([
@@ -176,7 +176,7 @@ EOT
         contains(["flac", "flv", "fmp4", "gif", "mp2", "mp3", "mp4", "mpg", "mxf", "oga", "ogg", "ts", "wav", "webm"], v.container)
       )
     ])
-    error_message = "must be one of: flac, flv, fmp4, gif, mp2, mp3, mp4, mpg, mxf, oga, ogg, ts, wav, webm"
+    error_message = "must be one of: \"flac\", \"flv\", \"fmp4\", \"gif\", \"mp2\", \"mp3\", \"mp4\", \"mpg\", \"mxf\", \"oga\", \"ogg\", \"ts\", \"wav\", \"webm\""
   }
   validation {
     condition = alltrue([
@@ -184,7 +184,7 @@ EOT
         v.thumbnails == null || (v.thumbnails.aspect_ratio == null || (contains(["auto", "1:1", "4:3", "3:2", "16:9"], v.thumbnails.aspect_ratio)))
       )
     ])
-    error_message = "must be one of: auto, 1:1, 4:3, 3:2, 16:9"
+    error_message = "must be one of: \"auto\", \"1:1\", \"4:3\", \"3:2\", \"16:9\""
   }
   validation {
     condition = alltrue([
@@ -192,7 +192,7 @@ EOT
         v.thumbnails == null || (v.thumbnails.padding_policy == null || (contains(["Pad", "NoPad"], v.thumbnails.padding_policy)))
       )
     ])
-    error_message = "must be one of: Pad, NoPad"
+    error_message = "must be one of: \"Pad\", \"NoPad\""
   }
   validation {
     condition = alltrue([
@@ -200,7 +200,7 @@ EOT
         v.thumbnails == null || (v.thumbnails.sizing_policy == null || (contains(["Fit", "Fill", "Stretch", "Keep", "ShrinkToFit", "ShrinkToFill"], v.thumbnails.sizing_policy)))
       )
     ])
-    error_message = "must be one of: Fit, Fill, Stretch, Keep, ShrinkToFit, ShrinkToFill"
+    error_message = "must be one of: \"Fit\", \"Fill\", \"Stretch\", \"Keep\", \"ShrinkToFit\", \"ShrinkToFill\""
   }
   validation {
     condition = alltrue([
@@ -208,7 +208,7 @@ EOT
         v.video == null || (v.video.aspect_ratio == null || (contains(["auto", "1:1", "4:3", "3:2", "16:9"], v.video.aspect_ratio)))
       )
     ])
-    error_message = "must be one of: auto, 1:1, 4:3, 3:2, 16:9"
+    error_message = "must be one of: \"auto\", \"1:1\", \"4:3\", \"3:2\", \"16:9\""
   }
   validation {
     condition = alltrue([
@@ -216,7 +216,7 @@ EOT
         v.video == null || (v.video.codec == null || (contains(["gif", "H.264", "mpeg2", "vp8", "vp9"], v.video.codec)))
       )
     ])
-    error_message = "must be one of: gif, H.264, mpeg2, vp8, vp9"
+    error_message = "must be one of: \"gif\", \"H.264\", \"mpeg2\", \"vp8\", \"vp9\""
   }
   validation {
     condition = alltrue([
@@ -224,7 +224,7 @@ EOT
         v.video == null || (v.video.display_aspect_ratio == null || (contains(["auto", "1:1", "4:3", "3:2", "16:9"], v.video.display_aspect_ratio)))
       )
     ])
-    error_message = "must be one of: auto, 1:1, 4:3, 3:2, 16:9"
+    error_message = "must be one of: \"auto\", \"1:1\", \"4:3\", \"3:2\", \"16:9\""
   }
   validation {
     condition = alltrue([
@@ -232,7 +232,7 @@ EOT
         v.video == null || (v.video.fixed_gop == null || (contains(["true", "false"], v.video.fixed_gop)))
       )
     ])
-    error_message = "must be one of: true, false"
+    error_message = "must be one of: \"true\", \"false\""
   }
   validation {
     condition = alltrue([
@@ -240,7 +240,7 @@ EOT
         v.video == null || (v.video.frame_rate == null || (contains(["auto", "10", "15", "23.97", "24", "25", "29.97", "30", "50", "60"], v.video.frame_rate)))
       )
     ])
-    error_message = "must be one of: auto, 10, 15, 23.97, 24, 25, 29.97, 30, 50, 60"
+    error_message = "must be one of: \"auto\", \"10\", \"15\", \"23.97\", \"24\", \"25\", \"29.97\", \"30\", \"50\", \"60\""
   }
   validation {
     condition = alltrue([
@@ -248,7 +248,7 @@ EOT
         v.video == null || (v.video.max_frame_rate == null || (contains(["10", "15", "23.97", "24", "25", "29.97", "30", "50", "60"], v.video.max_frame_rate)))
       )
     ])
-    error_message = "must be one of: 10, 15, 23.97, 24, 25, 29.97, 30, 50, 60"
+    error_message = "must be one of: \"10\", \"15\", \"23.97\", \"24\", \"25\", \"29.97\", \"30\", \"50\", \"60\""
   }
   validation {
     condition = alltrue([
@@ -256,7 +256,7 @@ EOT
         v.video == null || (v.video.padding_policy == null || (contains(["Pad", "NoPad"], v.video.padding_policy)))
       )
     ])
-    error_message = "must be one of: Pad, NoPad"
+    error_message = "must be one of: \"Pad\", \"NoPad\""
   }
   validation {
     condition = alltrue([
@@ -264,7 +264,7 @@ EOT
         v.video == null || (v.video.sizing_policy == null || (contains(["Fit", "Fill", "Stretch", "Keep", "ShrinkToFit", "ShrinkToFill"], v.video.sizing_policy)))
       )
     ])
-    error_message = "must be one of: Fit, Fill, Stretch, Keep, ShrinkToFit, ShrinkToFill"
+    error_message = "must be one of: \"Fit\", \"Fill\", \"Stretch\", \"Keep\", \"ShrinkToFit\", \"ShrinkToFill\""
   }
   validation {
     condition = alltrue([
@@ -272,7 +272,7 @@ EOT
         v.video_watermarks == null || alltrue([for item in v.video_watermarks : (item.horizontal_align == null || (contains(["Left", "Right", "Center"], item.horizontal_align)))])
       )
     ])
-    error_message = "must be one of: Left, Right, Center"
+    error_message = "must be one of: \"Left\", \"Right\", \"Center\""
   }
   validation {
     condition = alltrue([
@@ -280,7 +280,7 @@ EOT
         v.video_watermarks == null || alltrue([for item in v.video_watermarks : (item.sizing_policy == null || (contains(["Fit", "Stretch", "ShrinkToFit"], item.sizing_policy)))])
       )
     ])
-    error_message = "must be one of: Fit, Stretch, ShrinkToFit"
+    error_message = "must be one of: \"Fit\", \"Stretch\", \"ShrinkToFit\""
   }
   validation {
     condition = alltrue([
@@ -288,7 +288,7 @@ EOT
         v.video_watermarks == null || alltrue([for item in v.video_watermarks : (item.vertical_align == null || (contains(["Top", "Bottom", "Center"], item.vertical_align)))])
       )
     ])
-    error_message = "must be one of: Top, Bottom, Center"
+    error_message = "must be one of: \"Top\", \"Bottom\", \"Center\""
   }
   # Note: 5 additional provider-side validators are enforced at apply time but not mirrored as validation{} blocks here (bespoke or non-mechanically-translatable).
 }
